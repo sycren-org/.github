@@ -4,42 +4,42 @@
 
 <h1 align="center">Sycren</h1>
 
-<p align="center"><b>Un'unica piattaforma per lo sviluppo software, il cloud, i domini e la cybersecurity.</b></p>
+<p align="center"><b>One unified platform for software development, cloud, domains, and cybersecurity.</b></p>
 
-Sycren nasce per unificare in un'unica esperienza integrata tutti i servizi digitali di cui un'azienda o un professionista ha bisogno, eliminando la frammentazione tecnologica tra fornitori diversi.
-
----
-
-### 🎯 Missione
-
-Offrire un partner tecnologico completo — non solo un fornitore di servizi — con un'esperienza coerente, trasparente e scalabile.
-
-### 👁️ Visione
-
-Diventare un punto di riferimento per aziende e professionisti che cercano un alleato tecnologico affidabile, orientato a una crescita sostenibile nel tempo.
-
-### 💎 I nostri valori
-
-- **Trasparenza totale** — nessun costo nascosto, nessun processo opaco
-- **Partnership reale** — ogni cliente è un alleato strategico, non un numero
-- **Scalabilità sostenibile** — cresciamo seguendo la domanda reale
-- **Eccellenza operativa** — qualità e affidabilità in ogni progetto
+Sycren was created to unify all the digital services a business or professional needs into a single integrated experience, eliminating technology fragmentation across multiple providers.
 
 ---
 
-### 🧩 Cosa facciamo
+### 🎯 Mission
 
-- **Sviluppo Software** — applicazioni web, piattaforme SaaS, integrazioni su misura
-- **Cloud** — infrastrutture scalabili e gestite
-- **Domini** — gestione e configurazione DNS
-- **Cybersecurity** — protezione e monitoraggio dei sistemi
+To be a complete technology partner — not just a service provider — offering a consistent, transparent, and scalable experience.
+
+### 👁️ Vision
+
+To become a reference point for businesses and professionals looking for a reliable technology ally, focused on sustainable long-term growth.
+
+### 💎 Our values
+
+- **Total transparency** — no hidden costs, no opaque processes
+- **Real partnership** — every client is a strategic ally, not a number
+- **Sustainable scalability** — we grow following real demand
+- **Operational excellence** — quality and reliability in every project
 
 ---
 
-### 🌍 Dove trovarci
+### 🧩 What we do
 
-- 🌐 Sito web: [sycren.com](https://sycren.com)
+- **Software Development** — web applications, SaaS platforms, custom integrations
+- **Cloud** — scalable, managed infrastructure
+- **Domains** — DNS management and configuration
+- **Cybersecurity** — system protection and monitoring
 
 ---
 
-<p align="center"><i>Sycren — costruiamo la tecnologia su cui puoi contare.</i></p>
+### 🌍 Find us
+
+- 🌐 Website: [sycren.com](https://sycren.com)
+
+---
+
+<p align="center"><i>Sycren — building the technology you can rely on.</i></p>
