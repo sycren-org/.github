@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://sycren.com/icon.svg" alt="Sycren logo" width="96" height="96">
+  <img src="https://sycren.com/logo.png" alt="Sycren logo" width="96" height="96">
 </p>
 
 <h1 align="center">Sycren</h1>
